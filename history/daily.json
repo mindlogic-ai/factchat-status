@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:28:12.562Z",
+  "generatedAt": "2026-12-03T11:25:57.105Z",
   "days": 90,
   "sites": {
     "chat-api-gateway": [
@@ -451,7 +451,7 @@
       {
         "date": "2026-12-03",
         "uptime": 100,
-        "seconds": 37693
+        "seconds": 41157
       }
     ],
     "docs": [
@@ -903,7 +903,7 @@
       {
         "date": "2026-12-03",
         "uptime": 100,
-        "seconds": 37693
+        "seconds": 41157
       }
     ],
     "landing-page": [
@@ -1355,7 +1355,7 @@
       {
         "date": "2026-12-03",
         "uptime": 100,
-        "seconds": 37693
+        "seconds": 41157
       }
     ],
     "ncp": [
@@ -1807,7 +1807,7 @@
       {
         "date": "2026-12-03",
         "uptime": 100,
-        "seconds": 37693
+        "seconds": 41157
       }
     ],
     "web-app": [
@@ -2259,7 +2259,7 @@
       {
         "date": "2026-12-03",
         "uptime": 0,
-        "seconds": 37693
+        "seconds": 41157
       }
     ]
   }
