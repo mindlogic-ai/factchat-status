@@ -1,14 +1,9 @@
 {
-  "generatedAt": "2026-12-24T23:20:31.791Z",
+  "generatedAt": "2026-12-25T00:37:29.502Z",
   "days": 90,
   "sites": {
     "chat-api-gateway": [
       {
-        "date": "2026-09-26",
-        "uptime": 100,
-        "seconds": 86400
-      },
-      {
         "date": "2026-09-27",
         "uptime": 100,
         "seconds": 86400
@@ -451,16 +446,16 @@
       {
         "date": "2026-12-24",
         "uptime": 100,
-        "seconds": 84032
+        "seconds": 86400
+      },
+      {
+        "date": "2026-12-25",
+        "uptime": 100,
+        "seconds": 2250
       }
     ],
     "docs": [
       {
-        "date": "2026-09-26",
-        "uptime": 100,
-        "seconds": 86400
-      },
-      {
         "date": "2026-09-27",
         "uptime": 100,
         "seconds": 86400
@@ -903,16 +898,16 @@
       {
         "date": "2026-12-24",
         "uptime": 100,
-        "seconds": 84032
+        "seconds": 86400
+      },
+      {
+        "date": "2026-12-25",
+        "uptime": 100,
+        "seconds": 2250
       }
     ],
     "landing-page": [
       {
-        "date": "2026-09-26",
-        "uptime": 100,
-        "seconds": 86400
-      },
-      {
         "date": "2026-09-27",
         "uptime": 100,
         "seconds": 86400
@@ -1355,15 +1350,15 @@
       {
         "date": "2026-12-24",
         "uptime": 100,
-        "seconds": 84032
+        "seconds": 86400
+      },
+      {
+        "date": "2026-12-25",
+        "uptime": 100,
+        "seconds": 2250
       }
     ],
     "ncp": [
-      {
-        "date": "2026-09-26",
-        "uptime": 100,
-        "seconds": 86400
-      },
       {
         "date": "2026-09-27",
         "uptime": 100,
@@ -1807,15 +1802,15 @@
       {
         "date": "2026-12-24",
         "uptime": 100,
-        "seconds": 84032
+        "seconds": 86400
+      },
+      {
+        "date": "2026-12-25",
+        "uptime": 100,
+        "seconds": 2250
       }
     ],
     "web-app": [
-      {
-        "date": "2026-09-26",
-        "uptime": 0,
-        "seconds": 86400
-      },
       {
         "date": "2026-09-27",
         "uptime": 0,
@@ -2259,7 +2254,12 @@
       {
         "date": "2026-12-24",
         "uptime": 0,
-        "seconds": 84032
+        "seconds": 86400
+      },
+      {
+        "date": "2026-12-25",
+        "uptime": 0,
+        "seconds": 2250
       }
     ]
   }
